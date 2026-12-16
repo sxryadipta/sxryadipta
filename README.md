@@ -86,8 +86,8 @@
 
   
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [sxryadipta/risc-v-adder](https://github.com/sxryadipta/risc-v-adder)<br>
-2. ⬆️ Pushed undefined commit(s) to [sxryadipta/risc-v-adder](https://github.com/sxryadipta/risc-v-adder)<br>
+1. 💪 Opened PR [#5](undefined) in [sxryadipta/risc-v-adder](https://github.com/sxryadipta/risc-v-adder)<br>
+2. 💪 Opened PR [#6](undefined) in [sxryadipta/risc-v-adder](https://github.com/sxryadipta/risc-v-adder)<br>
 3. ⬆️ Pushed undefined commit(s) to [sxryadipta/risc-v-adder](https://github.com/sxryadipta/risc-v-adder)<br>
 4. ⬆️ Pushed undefined commit(s) to [sxryadipta/risc-v-adder](https://github.com/sxryadipta/risc-v-adder)<br>
 5. ⬆️ Pushed undefined commit(s) to [sxryadipta/risc-v-adder](https://github.com/sxryadipta/risc-v-adder)<br>

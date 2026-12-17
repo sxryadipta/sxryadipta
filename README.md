@@ -51,23 +51,6 @@
   
 ## 
 
-<b><samp>♟️ Chess stats</samp></b>
-  <br>
-  <p>
-   <img src= "https://chess-readme-stats.vercel.app/api/card/sxryadipta.svg" />
-  </p>
-
-
-
-
-<!-- CHESS_STORY -->
-
-
-
-
-
-
-##
 
 
   <h4><b><samp>📝 Latest Articles</samp></b></h4>

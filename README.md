@@ -7,7 +7,7 @@
 </h1>
 
 <p align="center">
-  <samp>A VLSI undergrad and self-taught developer building REST and GraphQL APIs with Node.js and Express, grinding DSA, and shipping tools that solve his own problems.</samp>
+  <samp>I am a VLSI undergrad drawn to product building, film criticism, creative storytelling, consumer psychology and independent ventures.</samp>
 </p>
 
 

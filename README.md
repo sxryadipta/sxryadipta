@@ -22,8 +22,7 @@
   
 - Occasionally cooks when at home; it's therapeutic, and the experiments occasionally taste surprisingly good too.
 
-- A collection of articles exploring unconventional interests, curious ideas, and unexpected intersections. Available on
-[Substack](https://sxryadipta.substack.com/).
+
 
 ##
 
